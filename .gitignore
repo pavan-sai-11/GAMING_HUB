@@ -5,3 +5,4 @@
 .project
 game_log.txt
 highscores.properties
+*.class
