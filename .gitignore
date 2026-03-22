@@ -1,0 +1,7 @@
+/bin/
+/.settings/
+.DS_Store
+.classpath
+.project
+game_log.txt
+highscores.properties
